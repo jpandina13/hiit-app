@@ -1,0 +1,65 @@
+{
+  "title": "25 MIN HIIT",
+  "eyebrow": "Home · Beginner · Full Body",
+
+  "config": {
+    "workDuration": 30,
+    "restDuration": 20,
+    "roundRestDuration": 60,
+    "rounds": 3
+  },
+
+  "warmup": [
+    {
+      "label": "Jumping Jacks",
+      "duration": 60,
+      "cue": "Arms full, land softly. Pace is easy — this is just waking up your joints."
+    },
+    {
+      "label": "Hip Circle + Arm Swing",
+      "duration": 60,
+      "cue": "5 big hip circles each direction, then 10 arm swings. Opens hips and shoulders."
+    },
+    {
+      "label": "Bodyweight Squat",
+      "duration": 60,
+      "cue": "Feet shoulder-width, chest tall, sit back and down. Slow and controlled."
+    }
+  ],
+
+  "circuit": [
+    {
+      "label": "Jump Rope (or Jumping Jacks)",
+      "cue": "Light on your feet, small jumps. If jump rope, use a basic bounce step — no tricks."
+    },
+    {
+      "label": "Dumbbell Romanian Deadlift",
+      "cue": "Hip hinge, soft knees, weight close to legs. Feel the hamstring stretch. Moderate weight."
+    },
+    {
+      "label": "Push-Up (or Knee Push-Up)",
+      "cue": "Plank body, elbows ~45°. Knee version is totally valid — full range of motion matters more."
+    },
+    {
+      "label": "Band Pull-Apart",
+      "cue": "Arms straight out, pull band to chest, squeeze shoulder blades. Slow and controlled."
+    },
+    {
+      "label": "Dumbbell Goblet Squat",
+      "cue": "Hold one DB at chest, elbows inside knees. Sit tall, drive through heels to stand."
+    }
+  ],
+
+  "cooldown": [
+    {
+      "label": "Standing Hip Flexor Stretch",
+      "duration": 60,
+      "cue": "Lunge position, back knee down. Lean forward gently. 30s each side."
+    },
+    {
+      "label": "Child's Pose + Slow Breathing",
+      "duration": 60,
+      "cue": "Arms extended, forehead down, breathe into your back. Let your heart rate drop."
+    }
+  ]
+}

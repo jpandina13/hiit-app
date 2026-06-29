@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIIT Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="appHeader"></header>
+
+<div class="timer-box">
+  <div class="timer-label">Interval Timer</div>
+  <div class="timer-display" id="timerDisplay">0:30</div>
+  <div class="timer-phase" id="timerPhase">—</div>
+  <div class="timer-exercise" id="timerExercise">Press Start</div>
+  <div class="timer-next" id="timerNext"></div>
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill" style="width:100%"></div>
+  </div>
+  <div class="controls">
+    <button class="btn btn-primary" id="startBtn">Start</button>
+    <button class="btn btn-secondary" id="skipBtn">Skip</button>
+    <button class="btn btn-secondary" id="resetBtn">Reset</button>
+  </div>
+</div>
+
+<div id="workoutContent"></div>
+
+<div class="complete-msg" id="completeMsg">
+  <div class="big">Done!</div>
+  <p>Great work.<br>Drink water and stretch.</p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
